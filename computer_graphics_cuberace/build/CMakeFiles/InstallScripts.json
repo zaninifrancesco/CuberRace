@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/francescozanini/Desktop/leo/CubeRace/computer_graphics_cuberace/build/cmake_install.cmake",
+		"/Users/francescozanini/Desktop/leo/CubeRace/computer_graphics_cuberace/build/glfw/cmake_install.cmake",
+		"/Users/francescozanini/Desktop/leo/CubeRace/computer_graphics_cuberace/build/glfw/src/cmake_install.cmake",
+		"/Users/francescozanini/Desktop/leo/CubeRace/computer_graphics_cuberace/build/glfw/docs/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

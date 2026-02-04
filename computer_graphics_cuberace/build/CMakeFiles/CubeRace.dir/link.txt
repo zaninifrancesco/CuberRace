@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/CubeRace.dir/src/main.cpp.o CMakeFiles/CubeRace.dir/src/scene.cpp.o CMakeFiles/CubeRace.dir/src/model.cpp.o -o CubeRace  glfw/src/libglfw3.a -framework OpenGL -framework Cocoa -framework IOKit -framework CoreVideo -framework CoreFoundation
